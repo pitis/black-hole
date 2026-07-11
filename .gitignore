@@ -1,0 +1,36 @@
+# Compiled binary (built with `go build`)
+/blackhole
+/black_hole_go
+
+# Go build/test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.o
+*.a
+
+# Coverage & profiling
+*.cover
+coverage.*
+*.prof
+cpu.pprof
+mem.pprof
+
+# Rendered frame dumps (`-dump out.png`, `-frames N`)
+*.png
+!docs/*.png
+
+# Editor / OS cruft
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# Go workspace file (usually local-only)
+go.work
+go.work.sum
